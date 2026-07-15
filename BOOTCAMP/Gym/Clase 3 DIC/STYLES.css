@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Montserrat;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: black;
+    color: white;
+}
+.container{
+    display: block;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+#fondo{
+    background-image: url('/img/portada-gimnasio.png');
+    height: 100vh;
+    background-size: cover;
+}
+header{
+    padding: 30px 0;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+}
+header nav li{
+    display: inline-block;
+    margin: 0 20px;
+}
+header nav a{
+    text-decoration: none;
+    color: white;
+}
+.logo{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.logo span{
+    color: yellow;
+}
+#portada-textos{
+    padding: 0 5%;
+}
+* #portada-textos h2{
+    font-size: 80px;
+    font-weight: 500;
+    width: 70%;
+    margin: 10% 0 5% 0;
+}
+* .btn-portada{
+    background-color: #ffff00;
+    color: black;
+    padding: 20px 60px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 40px;
+    margin-left: 10%;
+}
+* #razones{
+    margin: 10% auto;
+}
+* #razones h2{
+    font-size: 70px;
+}
+.cont-razones{
+    display: flex;
+    justify-content: space-between;
+
+}
+.razon{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 45%;
+    margin-bottom: 40px;
+    font-size: 24px;
+    
+}

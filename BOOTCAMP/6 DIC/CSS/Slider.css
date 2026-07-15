@@ -1,0 +1,18 @@
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    height: 600px;
+    padding: 40px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+    border: 1px solid #111111;
+    margin: 5px;
+}
+
+img {
+    transition: transform 500ms ease-in-out;
+    width: 100%;
+}
+
+img:hover {
+    transform: scale(1.2);
+}

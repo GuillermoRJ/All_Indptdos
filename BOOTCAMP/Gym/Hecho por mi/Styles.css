@@ -1,0 +1,69 @@
+body{
+    background-color: black;
+    background-image: url(img/portada-gimnasio.png);
+    background-repeat: no-repeat;
+    background-position: top left;
+    color: white;
+}
+.container{
+    width: 95%;
+    margin: 0 auto;
+}
+.container-header{
+    padding-top: 12px;
+    padding-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+.menu-nav ul{
+    list-style: none;
+
+}
+.menu-nav li{
+    display: inline;
+    margin-left: 40px;
+}
+.pag-principal span{
+    background: yellow;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 20px;
+    border-radius: 20px;
+    padding: 10px 20px ;
+}
+.info{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.info div{
+    width: 50%;
+}
+.info ul{
+    list-style: none;
+}
+.info-nav li{
+    display: flex;
+}
+.membresias span{
+    background: yellow;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 20px;
+    border-radius: 20px;
+    padding: 10px 20px ;
+}
+.membresias ul{
+    list-style: none
+;}
+.membresias section{
+    background-color: gray;
+    padding: 20px;
+    width: fit-content;
+    border-radius: 20px;
+}
+.membresias li{
+    display: inline;
+}

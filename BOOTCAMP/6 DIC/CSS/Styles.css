@@ -1,0 +1,22 @@
+button {
+    background-color: #4CAF50; /* Color de fondo */
+    color: white; /* Color del texto */
+    padding: 10px 20px; /* Espaciado interno */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Esquinas redondeadas */
+    cursor: pointer; /* Cursor de mano */
+    font-size: 16px; /* Tamaño de fuente */
+    margin-left: 50px;
+    }
+    button:hover {
+    background-color: #45a049; /* Color de fondo al pasar el ratón */
+}
+.texto-rojo {
+    color: red;
+}
+.texto-verde {
+    color: green;
+}
+h1{
+    margin-left: 45px;
+}    

@@ -1,0 +1,50 @@
+<section>
+  <div class="gallery">
+    <div class="principal">
+      <img [src]="img" alt="" />
+    </div>
+    <div class="options">
+      <button type="button" class="select-img" (click)="photo(1)"><img src="/img/Casa portada.webp" alt="" /></button>
+      <button type="button" class="select-img" (click)="photo(2)"><img src="/img/recámara.webp" alt="" /></button>
+      <button type="button" class="select-img" (click)="photo(3)"><img src="/img/sala.webp" alt="" /></button>
+    </div>
+  </div>
+
+  <div class="form">
+    <ul class="guest-night">
+        <li class="botones">
+            HUÉSPEDES
+        </li>
+        <li>
+            <button (click)="menos(1)">-</button><p>{{num1}}</p><button (click)="mas(1)">+</button>
+        </li>
+    </ul>
+    <ul class="guest-night">
+        <li class="botones">
+            NOCHES
+        </li>
+        <li>
+          <button (click)="menos(2)">-</button><p>{{num2}}</p><button (click)="mas(2)">+</button>
+        </li>
+    </ul>
+    <hr>
+    <ul class="extra"> 
+        <li>EXTRAS</li>
+        <li> <input type="checkbox" id="checkbox1"(click)="checkuno()"> + MASCOTA ${{price1}}.00MXN</li>
+        <li> <input type="checkbox" id="checkbox2"(click)="checkdos()"> + CALEFACCION ${{price2}}.00MXN</li>
+        <li> <input type="checkbox" id="checkbox3"(click)="checktres()"> + RUTA DE MONTAÑA ${{price3}}.00MXN</li>
+        <li> <input type="checkbox" id="checkbox4"(click)="checkcuatro()"> + SENDERISMO ${{price4}}.00MXN</li>
+        <li> <input type="checkbox" id="checkbox5"(click)="checkcinco()"> + VISITA A LA CASCADA ${{price5}}.00MXN</li>
+    </ul>
+    <hr>
+    <ul class="guest-night">
+        <li>
+            <p class="total">TOTAL CON IMPUESTOS:</p>
+        </li>
+        <li>
+            <p class="totalp">${{totalprice}} MXN</p>
+        </li>
+    </ul>
+    <button class="reservar">RESERVAR</button>
+  </div>
+</section>

@@ -1,0 +1,32 @@
+.aside-menu {
+  padding: 1px 0;
+  height: 800px;
+  border: 1px solid black;
+  color: gray;
+}
+ul {
+  text-decoration: none;
+  list-style: none;
+  margin-top: 100px;
+  margin-bottom: 150px;
+}
+li{
+  display: flex;
+  align-items: center;
+  justify-content: left;
+}
+.aside-menu li:hover {
+  color: #2faf2f;
+  cursor: pointer;
+}
+.aside-menu li {
+  width: 100%;
+  margin: 10px 0;
+  line-height: 1.8;
+  padding: 12px;
+  font-size: 30px;
+}
+.icon {
+  height: 35px;
+  margin: 0 5px 0 0;
+}

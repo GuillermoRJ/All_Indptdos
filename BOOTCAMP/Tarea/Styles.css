@@ -1,0 +1,27 @@
+body{
+    background-color: lightgray;
+}
+.header{
+    background-color: grey;
+    width: 100%;
+}
+.ci{
+    color: black;
+}
+.ci:hover{
+    color: white;
+    cursor: pointer;
+}
+.texto{
+    background-color: aliceblue;
+}
+img{
+    width: 600px;
+    height: 400px;
+}
+img:hover{
+   cursor: pointer;
+}
+footer{
+    background-color: grey;
+}

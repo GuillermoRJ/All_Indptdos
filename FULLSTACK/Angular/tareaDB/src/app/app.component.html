@@ -1,0 +1,105 @@
+<header id="header" class="header">
+  <div class="header-container">
+    <div>
+      <ul class="header-item">
+        <div>
+          <li>
+            <a>
+              <img src="/Inadaptados_logo.jpg" class="logo-image" />
+            </a>
+          </li>
+        </div>
+      </ul>
+    </div>
+    <!-- menu-->
+    <div>
+      <ul class="header-item">
+        <li>
+          <i class="fas fa-bars icon"></i>
+        </li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <header>
+    <h1>Practicando Double Binding</h1>
+  </header>
+  <div class="controls">
+    <button (click)="enableTextarea()">Agregar nueva entrada</button>
+    <div class="option">
+      <label for="font">Tipografía: </label>
+      <select id="font" [(ngModel)]="selectedFont">
+        <option value="Arial">Arial</option>
+        <option value="Georgia">Georgia</option>
+        <option value="Courier New">Courier New</option>
+      </select>
+    </div>
+    <div class="option">
+      <label for="size">Tamaño: </label>
+      <select id="size" [(ngModel)]="selectedSize">
+        <option value="12">12</option>
+        <option value="16">16</option>
+        <option value="18">18</option>
+        <option value="20">20</option>
+      </select>
+    </div>
+    <div class="option">
+      <label for="color">Color: </label>
+      <select id="color" [(ngModel)]="selectedColor">
+        <option value="black">Negro</option>
+        <option value="blue">Azul</option>
+        <option value="red">Rojo</option>
+      </select>      
+    </div>
+    <div class="option">
+      <label for="LineHeight">Interlineado: </label>
+      <select id="LineHeight" [(ngModel)]="selectedLineHeight">
+        <option value="1.5">1.5</option>
+        <option value="2">2</option>
+        <option value="5">5</option>
+      </select>      
+    </div>
+    <div class="option">
+      <label for="LineAlign">Alineación: </label>
+      <select id="LineAlign" [(ngModel)]="selectedLineAlign">
+        <option value="left">Izquierda</option>
+        <option value="center">Centrado</option>
+        <option value="right">Derecha</option>
+      </select>      
+    </div>
+
+
+    <div class="option">
+      <label for="LineDecoration">Subrayado: </label>
+      <select id="LineDecoration" [(ngModel)]="selectedLineDecoration">
+        <option value="none">Sin subrayado</option>
+        <option value="underline">Con subrayado</option>
+      </select>      
+    </div>
+
+
+
+    <textarea
+      [disabled]="!isTextareaEnabled"
+      [(ngModel)]="blogText"
+      [style.font-family]="selectedFont"
+      [style.font-size.px]="selectedSize"
+      [style.color]="selectedColor"
+      [style.line-height]="selectedLineHeight"
+      [style.text-align]="selectedLineAlign"
+      [style.text-decoration]="selectedLineDecoration"
+      placeholder="Escribe aquí tu entrada..."
+    ></textarea>
+  </div>
+</div>
+
+<footer>
+  <div class="copyright">
+    <p>
+      Coppyright {{ footerDate }} by
+      <a href="#"><span>&copy;</span>Indptdos</a> - All right reserved
+    </p>
+  </div>
+</footer>

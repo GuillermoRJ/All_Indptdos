@@ -1,0 +1,36 @@
+.container{
+    justify-self: center;
+    width: 80%;
+    font-weight: 600;
+}
+.menu {
+  display: flex;
+  justify-self: center;
+  justify-content: space-between;
+  list-style: none;
+  width: 70%;
+}
+h2{
+    font-size: 35px;
+}
+.options {
+  list-style: none;
+  text-align: right;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+a:hover {
+  color: #2faf2f;
+}
+.menu2{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: auto;
+  }
+  .right{
+    list-style: none;
+    text-align: right;
+  }

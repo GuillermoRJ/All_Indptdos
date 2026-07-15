@@ -1,0 +1,72 @@
+<main>
+    <div class="container">
+        <div class="header">
+            <h1>Pendientes</h1>
+            <p>{{taskList.length}} Tarea/s</p>
+        </div>
+        <div class="add-container">
+            <div class="add-header">
+                <h3>Agregar tarea</h3>
+                <br>
+                <input 
+                type="date"
+                [value]="newTask.date"
+                (input)="onDateChange($event)"
+                />
+            </div>
+            <div class="add-main">
+                <label for="title">Titulo</label>
+                <input for="text" id="title" [(ngModel)]="newTask.title" />
+                <label for="description">Descripción</label>
+                <textarea class="textarea"
+                 name="" 
+                 id="description"
+                 [(ngModel)]="newTask.description">
+                </textarea>
+            </div>
+            <div class="add-buttons">
+                <button (click)="cancel()" >Cancelar</button>
+                <button (click)="addTask()" >Agregar</button>
+            </div>
+        </div>
+        <div class="tasks">
+            @for (task of taskList; track task; let i=$index) {
+                <div class="task">
+                    <div class="check-buttons">
+                        @if (task.status) {
+                            <button (click)="onCheck(i)" class="check-button">
+                                <img src="/check verde.png" alt="">
+                            </button>
+                        }@else {
+                            <button (click)="onCheck(i)" class="check-button">
+                                <img src="/circulo.png" alt="">
+                            </button>
+                        }
+                    </div>
+                    <div class="info">
+                        <div class="info-title">
+                            <div class="title-items">
+                                <h2 [class]="checkStatus(task)">{{task.title}}</h2>
+                                @if (task.status && currentDate < task.date!) {
+                                    <img src="/calendario verde.png" alt="">
+                                }@else if (currentDate > task.date!) {
+                                    <img src="/calendario rojo.png" alt="">
+                                }@else {
+                                    <img src="/calendario gris.png" alt="">
+                                }
+                                <p [class]="checkStatus(task)">{{showDate(task.date!)}} </p>
+                            </div>
+                            @if (task.status && currentDate < task.date!) {
+                                <button [class]="checkStatus(task)">Completado</button>
+                            }@if (currentDate > task.date!) {
+                                <button [class]="checkStatus(task)">Fuera de tiempo</button>
+                            }
+                        </div>
+                        <p>{{task.description}}</p>
+                    </div>
+                </div>
+            }
+        </div>
+        
+    </div>
+</main>

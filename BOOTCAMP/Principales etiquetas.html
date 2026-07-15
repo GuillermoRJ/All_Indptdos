@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Inadaptados</title>
+      <!-- La etiqueta <title> hace referencia al nombre de nuestra página que se va a ver reflejada como el título que aparece en la pestaña de nuestro buscador -->
+</head>
+ <!--La etiqueta <head> hace referencia a información sobre la página que no se muestra directamente en el navegador. La información colocada acá proporciona detalles importantes sobre la página web como su título, enlace a las hojas de estilos CSS o metadatos-->
+<body>
+ <!--La etiqueta <body> contiene el contenido que los usuarios verán y con el que interactuarán cuando visiten la página web. Es el cuerpo de nuestra página web, y aquí colocaremos todo lo que nos gustaría ver en nuestra página web: desde textos, imágenes, videos, links, tablas, formularios, etc.
+.....-->  
+    <h1>Inadaptados</h1>
+    <h2>Cursos de programación</h2>
+    <h3>Introducción a HTML</h3>
+    <h4>Estructuras de las etiquetas</h4>
+    <h5>Historia de HTML</h5>
+    <!--Las etiquetas h hacen referencia al header o a los títulos, solo existen del h1 al h6 donde h1
+     es el de mayor importancia y h6 el de menor-->
+    <p>Tim Berners-Lee era ingeniero de software en el <a href="https://home.cern/">Centro Europeo de Física de Partículas (CERN)</a> y notó que los científicos tenían problemas para compartir información por lo que creó un sistema para compartir información entre ordenadores. Al cual llamó World Wide Web para el cual utilizó un protocolo de transferencia de hipertexto o por sus siglas http, y ¿qué lenguaje crees que utilizó para comunicarse en este sitio?</p>
+    <!--La etiqueta <p> hace referencia a un párrafo-->
+    <a href="https://www.google.com/?hl=es">Más información</a>
+    <!--La etiqueta <a> hace referencia a los hipervínculos y significa anchor o elemento ancla y nos permite ir a otras páginas de internet, archivos o ubicaciones dentro del mismo sitio web, y tiene que ir acompañado con un atributo href obligatoriamente, para indicar a dónde nos va a dirigir este texto, href significa HyperReference o en español Referencia de hipertexto y va acompañado de la página o sitio al que queremos que nos dirija-->
+    <h6>Etiquetas principales</h6>
+    <hr>
+      <!--La etiqueta <hr> hace refrencia a una división visual entre contenidos dibujando una línea horizontal que abarca el ancho del contenedor en el que se encuentre. No tiene una etiqueta de cierre porque se autocierra en HTML, es decir al ponerla es una línea sin más ....-->
+    <ol>
+        <li>Etiqueta de título</li>
+        <li>Etiqueta de parrafo</li>
+        <li>Etiqueta de listados</li>
+        <li>Principales etiquetas</li>
+    </ol>
+      <!--La etiqueta de <ol> hace referencia a un listado organizado o consecutivo, ya sea con numeración o alfabéticamente-->
+    <ul>
+        <li>Etiqueta de título</li>
+        <li>Etiqueta de parrafo</li>
+        <li>Etiqueta de listados</li>
+        <li>Principales etiquetas</li>
+    </ul>
+     <!--La etiqueta de <ul> hace referencia a un listado desorganizado es decir sin secuencia, se utiliza para crear una lista de elementos que no tienen un órden en específico-->
+    <img src="https://science.nasa.gov/wp-content/uploads/2023/09/Carina_Nebula-1.jpeg?w=640&format=webp"/>
+    <img src="Img/logo-inadaptados.png"/ width="400">
+     <!--La etiqueta imagen hace referencia a una imagen ¿y porque esta etiqueta no se abre y se cierra si lo hemos mencionado constantemente? El cierre de etiquetas se hace para indicar al navegador que no vamos a agregarle más información a la etiqueta, no asignaremos más atributos como cambiar el tamañao o color, ni colocaremos contenido dentro de ella. Sin embargo el "auto-cierre" de las etiquetas se da porque no puede contener otra etiqueta en sí dentro de ella. Al colocar una imagen o la etiqueta de imagen será la imagen y ya, no podremos agregarle un color o un texto dentro de la imagen, a menos que sea un fondo, pero eso lo veremos en CSS-->
+    <!--El atributo src="" hace referencia a source o fuente en español y es obligatorio dentro de la etiqueta de imagen para especificar la ruta donde se encuentra nuestra imagen, puede ser una ruta obtenida dentro de nuestros archivos o una que se encuentre alojada en la web....-->
+    <!--El atributo width hace referencia al ancho-->
+    <!--El atributo de hegth hace referencia a la altura-->
+    <!--Ambos permiten especificar las dimensiones de la imagen que se va a mostrar. Especificarlas ayuda a que el navegador reserve un espacio antes de que la imagen se cargue completamente y evita que el diseño de la página se re-organice cuando las imágenes carguen completamente-->
+    <!--Podemos especificar con números las medidas en las que queremos cargar nuestra imagen o darle un porcentaje del ancho de la imagen en la que queremos que se muestre como width=50%--> 
+    <form>
+    <!--La etiqueta de form hace referencia a un formulario y dentro se desglosan todos los elementos que necesitamos para construir uno-->
+        <label>Nombre</label>
+        <!--la etiqueta <label> hace referencia al campo del formulario que queremos obtener, es el texto que describe qué debe de colocar el usuario dentro del campo del formulario-->
+        <input type="text"/>
+        <!--la etiqueta <input> nos arroja el recuadro del formulario donde tendremos que poner la información. Nos permite crear campos interactivos para el usuario como campos de texto o contraseña, emails o casillas de verificación o checkboxes-->
+        <br>
+        <!--la etiqueta <br> quiere decir un salto de línea o en inglés line break, esto nos ayuda a dar un pequeño espacio entre nuestras etiquetas, pero no es recomendada utilizar para dar márgenes grandes, ya que esto es más recomendado hacerlo a través de CSS-->
+        <label>Whatsapp</label>
+        <input type="tel" placeholder="Escribe tu Whatsapp"/>
+        <br>
+        <label>Email</label>
+        <input type="email"/>
+        <!--el atributo type hace referencia al tipo de control de entrada que se creará, si será de texto, contraseña, checkbox, y el valor file nos indica que podremos subir un archivo al servidor, que incluiremos cuando tengamos uno a dónde enviar los datos-->
+        <br>
+        <label>INE</label>
+        <input type="file"/>
+        <br>
+        <label><a href="https://www.google.com">Acepto aviso de privacidad</a></label>
+        <input type="checkbox"/>
+         <!--El valor checkbox hace referencia a una casilla de verificación, permite a los usuarios seleccionar o desceleccionar opciones para dar consentimiento o confirmar algunos requisitos que necesitemos que nos confirme, como los términos y condiciones de una página ....-->
+        <br>
+        <label>Sugerencias</label>
+        <textarea placeholder="Escribe aquí todas tus sugerencias"></textarea>
+        <br>
+        <button type="submit">Enviar</button>
+        <!--La etiqueta button hace referencia a un botón que tendrá una acción, esta etiqueta te permite incluir texto, imágenes, íconos u otros elementos html-->
+        <!--la propiedad submit es una acción del botón que nos indica que es para enviar información al servidor, podríamos agregar "reset" para borrar también la información-->
+    </form>
+    <table>
+    <!--La etiqueta <table> nos permite incluir una tabla dentro de nuestro html, esta es la etiqueta que encierra las etiquetas que componen una tabla, como los son las columnas y las filas-->
+        <tr>
+        <!--La etiqueta <tr> significa table row o fila de la tabla, y entre cada fila van las celdas de las tabla-->
+            <th>Nombre del curso</th>
+            <th>Número de alumnos</th>
+            <th>Mes de inicio</th>
+             <!--La etiqueta <th> quiere decir table header o encabezados y al colocarlas hacemos mención que estas celdas son los títulos de las columnas y para vista humana se muestran en negritas .....-->
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>40 alumnos</td>
+            <td>Diciembre</td>
+            <!--La etiqueta <td> hace referencia a table data, que son cada uno de los datos que se encuentran dentro de nuestras filas-->
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>50 alumnos</td>
+            <td>Enero</td>
+        </tr>
+        <tr>
+            <td>Javascript</td>
+            <td>60 alumnos</td>
+            <td>Agosto</td>
+        </tr>
+    </table>
+    <!--Esto es un comentario-->
+</body>
+</html>

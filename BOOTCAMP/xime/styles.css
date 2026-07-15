@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+body {
+    margin: 0;
+}
+
+#inicio {
+    background: url(/vidanta-assets/img/inicio.gif);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin: 0;
+}
+
+#header {
+    height: auto;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    box-sizing: border-box;
+    height: 80px;
+    transition: 0.5s;
+}
+
+.logo {
+    height: 40px;
+}
+
+.main-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+.menu-item {
+    margin: 0 1rem;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+    color: #f2f2f2;
+}
+
+.menu-item:hover {
+    color: var(--main-color);
+}

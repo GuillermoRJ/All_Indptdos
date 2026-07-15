@@ -1,0 +1,88 @@
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#MainNavbar" aria-controls="MainNavbar" 
+     aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <div class="offcanvas offcanvas-start " tabindex="-1" id="MainNavbar" aria-labelledby="NavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasLabel">Offcanvas</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown button
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div style="text-align:end;padding: 10px">
+  <i style="font-style:48px;margin-right: 20px;" class="fas fa-th"></i>
+  <i style="font-style:48px;margin-right: 20px" class="fas fa-list"></i>
+</div>
+<hr>
+
+
+
+
+@for (i of fnGetItemsNumber(); track $index){
+ 
+  @if ($index==0){
+<div class="card mb-3">
+   @for (p of fnGetItems($index); track p) {
+   <div>
+     <app-card
+       [p]="p"
+       (showInfo)="fnCallFromChild($event)"
+     ></app-card>
+   </div>
+   }
+ </div>
+}@else {
+ <div  class="card col-md-12 mb-3">
+   @for (p of fnGetItems($index); track p) {
+   <div>
+     <app-card [p]="p" (showInfo)="fnCallFromChild($event)" ></app-card>
+   </div>
+   }
+  </div>
+ 
+} 
+
+}
+
+<!--Para @input/output falta poner aunque sea 2 componentes-->
+<!--Falta hacer el footer-->
+
+
+
+
+
+@for (p of fnGetItemsNumber(); track p) {
+  <div class="card col-md-3 mb-3">   <!--col-mb-n(este numero divide)-->
+    <img [src]="p.img" class="card-img-top" alt="..." />
+    <div class="card-body">
+      <h5 class="card-title">{{p.name}}</h5>
+      <p class="card-text">{{p.description}}</p>
+      <p class="card-text">
+        <small class="text-body-secondary">${{p.price}}</small>
+      </p>
+    </div>
+  </div>
+  
+<app-card></app-card>
+
+}

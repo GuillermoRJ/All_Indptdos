@@ -1,0 +1,112 @@
+
+section {
+  display: flex;
+}
+.gallery {
+  height: fit-content;
+  width: 300px;
+  margin: 30px;
+  width: 60%;
+  display: block;
+  justify-items: center;
+}
+.principal img {
+  height: 500px;
+  width: 750px;
+  border-radius: 16px;
+}
+.options {
+  align-items: center;
+}
+
+.select-img {
+  height: fit-content;
+  width: fit-content;
+  border: none;
+  margin: 10px;
+  padding: 0%;
+  background-color: transparent;
+}
+.select-img:hover {
+  cursor: pointer;
+}
+.select-img img {
+  height: 100px;
+  width: 150px;
+  border-radius: 8px;
+  filter: saturate(0.4);
+  transition: 0.5s ease;
+}
+.select-img img:hover {
+  filter: saturate(1);
+  transform: scale(1.2);
+}
+.form {
+  height: fit-content;
+  background-color: rgb(223, 222, 222);
+  margin: 30px;
+  width: 27%;
+  border-radius: 24px;
+}
+.guest-night {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+.guest-night li {
+  display: flex;
+  align-items: center;
+  margin: 0 10px ;
+  
+}
+.guest-night li button {
+  height: 20px;
+  width: 20px;
+  background-color: white;
+  border-radius: 20px;
+}
+.guest-night li button:hover {
+  cursor: pointer;
+}
+.guest-night li p {
+  margin: 0 5px;
+}
+.botones{
+  font-weight: bolder;
+  color:rgb(255, 153, 0) ;
+}
+.extra {
+  list-style: none;
+  line-height: 30px;
+}
+.extra li {
+  margin-bottom: 20px;
+}
+.total{
+  font-size: 15px;
+  font-weight: bold;
+}
+.totalp{
+  font-size: 20px;
+  font-weight: bolder;
+}
+hr{
+  width: 85%;
+}
+
+.reservar {
+  width: 92%;
+  background-color: white;
+  color: black;
+  border: none;
+  margin: 20px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.reservar:hover {
+  background-color: gray;
+}

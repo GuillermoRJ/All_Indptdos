@@ -1,0 +1,9 @@
+
+    <!--Presenta el boton para agregar imagenes-->
+
+<app-img-container [images]="imgArray" (reloadImgs)="ngOnInit()" ></app-img-container>
+    <!--Presenta imagenes almacenadas en LocalStorage-->
+
+<app-newimage-form [modalID]="newImageModalId" (reloadImg)="ngOnInit()"></app-newimage-form>
+    <!--Llama el form para agregar imagenes en caso de presionar el boton-->
+

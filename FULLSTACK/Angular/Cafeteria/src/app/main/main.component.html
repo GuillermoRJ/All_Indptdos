@@ -1,0 +1,33 @@
+<div class="container">
+  <section class="seasonal-section">
+    <h1>Disfrutalos</h1>
+    <h2>Conoce nuestras bebidas de temporada</h2>
+  </section>
+
+  <section class="food">
+    @for (i of items; track i) {
+    <div class="collapsible" [class.open]="globalkey === i.text">
+      <h1 (click)="fnOpenCollapsible(i.text)" class="title"></h1>
+      @if(globalkey=== i.text){
+      <div class="options">
+        @for (j of i.subMenu; track j) {
+        <button 
+            class="menu-button" 
+            [class.activate]="selectedOption === j.text"
+            (click)="fnSelectOption(j.images, j.text)"            
+            >{{ j.text }}</button>
+        }
+      </div>
+      <div class="imgs-container"></div>
+      @for (images of selectedImage; track images) {
+        <img 
+        src="/assets/{{images}}"
+         alt=""
+         class="image-item"
+         [class.visible]="images === currentImage">
+      }
+      }
+    </div>
+    }
+  </section>
+</div>

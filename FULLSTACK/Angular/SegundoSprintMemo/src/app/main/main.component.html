@@ -1,0 +1,48 @@
+<div class="top"></div>
+
+<div class="container">
+  <div class="main">
+    <section class="menu">
+      <select [(ngModel)]="tipo" (ngModelChange)="notificaCambio($event)" name="" id="">
+        <option value="Desayuno">Desayuno</option>
+        <option value="Comida">Comida</option>
+        <option value="Cena">Cena</option>
+      </select>
+    </section>
+
+    <section class="forms-img">
+      <div>
+        <input type="file" id="fileInput" accept="image/*" (change)="onFileSelected($event)" required/>        <img [src]="newItem.image" alt="Image" class="s-img" />
+      </div>
+    </section>
+
+    <section class="form">
+      <input class="title-input" placeholder="Titulo" type="text" id="title" [(ngModel)]="newItem.name" required/>
+      <input class="number-input" placeholder="Precio" type="number" min="0" [(ngModel)]="newItem.price" required>
+      <input class="number-input" placeholder="cantidad" type="number" min="0" [(ngModel)]="newItem.quantity" required>
+      <input class="title-input" placeholder="Descripcion" type="text" id="title" [(ngModel)]="newItem.description" required/>
+
+      <button (click)="cancel()" [class]="addItem">Cancelar</button>
+      <button (click)="addItem()" [class]="cancel">Agregar</button>
+    </section>
+    <p>Alimentos</p>
+    <hr />
+    @for (j of item; track j; let i=$index) {
+    <div class="items">
+      <div class="info">
+        <img src="{{j.image}}" alt="" class="img-item" />
+        <ul>
+          <li class="item-title"><p >{{j.name}}</p></li>
+          <li class="item-desc"><p>{{j.description}}</p></li>
+        </ul>
+      </div>
+      <ul class="item-info">
+        <li class="item-desc"><p>{{j.quantity}}</p></li>
+        <li class="item-desc"><p>{{j.price}}</p></li>
+        <li class="item-desc"><p>{{checkStatus(j)}}</p></li>
+      </ul>
+    </div>
+    }
+  </div>
+  <div class="right"></div>
+</div>

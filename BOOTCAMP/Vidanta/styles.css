@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+body {
+    margin: 0;
+    font-family: Nunito;
+}
+
+#inicio {
+    background: url(/vidanta-assets/img/inicio.gif);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin: 0;
+}
+
+#header {
+    height: auto;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    box-sizing: border-box;
+    height: 80px;
+    transition: 0.5s;
+}
+
+.logo {
+    height: 40px;
+}
+
+.main-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+.menu-item {
+    margin: 0 1rem;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+    color: #FFFFFF;
+}
+
+.menu-item:hover {
+    color: var(--main-color);
+}
+
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 748px;
+}
+
+.titulo {
+    text-align: center;
+    width: 45%;
+    color: white;
+    font-family: Libre Bodoni;
+    font-size: 30px;
+}
+
+#vida-vacations {
+    background: url(/vidanta-assets/img/bienvenido.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin: 0;
+}
+
+.inicio1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+}
+
+.titulo1 {
+    align-items: center;
+    text-align: center;
+    width: 25%;
+    font-family: Libre Bodoni;
+    color: #205375;
+}
+
+.texto {
+    align-items: center;
+    text-align: center;
+    width: 43%;
+    color: white;
+}
+
+.conozca-mas {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #66AAA0;
+    color: white;
+}
+
+.titulo-solo {
+    text-align: center;
+    font-family: Libre Bodoni;
+    color: #205375;
+}
+
+#worlds-elegant {
+    background: url(/vidanta-assets/img/elegant.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin: 0;
+}
+
+.worlds {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    height: 570px;
+    padding-right: 40px;
+}
+
+.worlds-logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#destinos {
+    background: url(/vidanta-assets/img/fondo-body.jpg);
+    background-repeat: repeat;
+    background-size: 100%;
+    margin: 0;
+}
+
+.inicio2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 1400px;
+}
+
+.titulo2 {
+    align-items: center;
+    text-align: center;
+    width: 25%;
+    font-family: Libre Bodoni;
+    color: #205375;
+}
+
+.texto2 {
+    align-items: center;
+    text-align: center;
+    font-size: small;
+    width: 95%;
+    color: #848484;
+}
+
+#experiencias {
+    background: url(/vidanta-assets/img/experiencias.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin: 0;
+}
+
+.worlds {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    height: 570px;
+    padding-right: 40px;
+}
+
+.titulo3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    width: 30%;
+    font-family: Libre Bodoni;
+    color: white;
+}
+
+#final {
+    background: url(/vidanta-assets/img/final.gif);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin: 0;
+}
+
+.final {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 578px;
+}
+
+footer {
+    background-color: #002038;
+    color: white;
+    padding: 20px 0 0 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    align-items: center;
+    justify-items: center;
+}
+
+.footer-links img {
+    height: 20px;
+
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 5px 0;
+}
+
+.logofinal {
+    margin: 20px 0;
+}
+
+.logofinal img {
+    height: 80px;
+}
+
+.copyright {
+    background-color: #35858B;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    height: auto;
+    padding: 40px;
+    border: 1px solid #111111;
+    margin: 5px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.card2 {
+    background-color: #ffffff;
+    border-radius: 10px;
+    height: 330px;
+    padding: 10px;
+    border: 1px solid #111111;
+    margin: 5px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.img {
+    transition: transform 500ms ease-in-out;
+    width: 100%;
+}
+
+.img:hover {
+    transform: scale(1.2);
+}
+
+#experiencias2 {
+    background: url(/vidanta-assets/img/fondo-body.jpg);
+    background-repeat: repeat;
+    background-size: 100%;
+    margin: 0;
+}
+
+.img2 {
+    transition: transform 500ms ease-in-out;
+    width: 50%;
+    height: auto;
+}
